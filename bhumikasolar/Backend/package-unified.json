@@ -1,0 +1,36 @@
+{
+  "name": "solar-unified-backend",
+  "version": "1.0.0",
+  "description": "Unified Solar CRM Backend with 10 core tables",
+  "main": "server-unified.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server-unified.js",
+    "dev": "node --watch server-unified.js",
+    "init-db": "node -e \"import('./unified-db.js').then(m => m.initializeUnifiedDatabase())\"",
+    "seed-db": "node -e \"import('./unified-db.js').then(m => m.seedDefaultData())\"",
+    "migrate": "node migrate-to-unified.js",
+    "setup": "npm run init-db && npm run seed-db"
+  },
+  "keywords": [
+    "solar",
+    "crm",
+    "unified",
+    "database",
+    "api"
+  ],
+  "author": "Solar CRM Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

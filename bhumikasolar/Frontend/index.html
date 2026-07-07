@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bhumika Solar</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#000000',
+              'background-light': '#f6f7fb',
+              'background-dark': '#070a12',
+              'deep-charcoal': '#111827',
+              'midnight-blue': '#1E3A8A',
+              'electric-blue': '#3B82F6',
+              'tech-gray': '#374151',
+              'light-gray': '#9CA3AF'
+            },
+            fontFamily: {
+              display: ['Spline Sans', 'sans-serif']
+            },
+            borderRadius: {
+              'DEFAULT': '1rem',
+              lg: '2rem',
+              xl: '3rem',
+              full: '9999px',
+              card: '1rem'
+            }
+          }
+        }
+      };
+    </script>
+    <style>
+      body { font-family: 'Spline Sans', sans-serif; min-height: 100vh; }
+
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .active-icon {
+        font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+
+      .tech-container { background: rgba(255,255,255,0.70); border: 1px solid rgba(226, 232, 240, 0.70); box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07); backdrop-filter: blur(14px); }
+      .tech-card { background: rgba(255,255,255,0.72); border: 1px solid rgba(226, 232, 240, 0.70); box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07); border-radius: 1rem; backdrop-filter: blur(14px); }
+      .sidebar-active { background: rgba(255, 255, 255, 0.12); color: #ffffff; }
+      .primary-btn { background: #000000; color: #ffffff; font-weight: 700; border-radius: 9999px; transition: box-shadow 200ms ease, transform 200ms ease; }
+      .primary-btn:hover { box-shadow: 0 16px 30px rgba(0, 0, 0, 0.32); transform: translateY(-1px); }
+
+      .tech-container, .tech-card { color: #0f172a; }
+
+      .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+      .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.60); border-radius: 999px; }
+
+      .dark body { color: #f8fafc; }
+      .dark .tech-container { background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(51, 65, 85, 0.70); box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35); }
+      .dark .tech-card { background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(51, 65, 85, 0.70); box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35); }
+      .dark .sidebar-active { background: rgba(255, 255, 255, 0.12); color: #ffffff; }
+      .dark .tech-container, .dark .tech-card { color: #f8fafc; }
+
+      .app-sidebar-bg { background: #1A1F2E; }
+      .app-header-bg { background: #1A1F2E; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gradient-to-br from-slate-50 via-slate-100 to-indigo-50 dark:from-slate-950 dark:via-slate-900 dark:to-indigo-950 font-display text-slate-900 dark:text-slate-50 antialiased overflow-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

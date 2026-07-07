@@ -1,0 +1,37 @@
+﻿
+--- 1. Listing ALL Categories ---
+Category: ON_GRID
+Category: OffGrid-Panel
+Category: OffGrid-Inverter
+Category: OffGrid-Structure
+Category: OffGrid-BOS
+Category: OffGrid-Protection
+Category: OffGrid-Battery
+Category: OffGrid-Civil
+Category: OffGrid-Documentation
+Category: OffGrid-Logistics
+
+--- 2. Searching for "nvetr" GLOBALLY ---
+[Material] ID: 7254e579-f5ec-11f0-a000-00e04f12def1, Name: INVERTERS, Category: ON_GRID
+[Material] ID: 7c2b0005-f5eb-11f0-a000-00e04f12def1, Name: INVERTERS, Category: ON_GRID
+[Material] ID: c3a93533-f854-11f0-a198-00e04f12def1, Name: INVERTERS, Category: OffGrid-Inverter
+
+--- 3. Checking Off-Grid Miscellaneous Typo ---
+Found 15 Off-Grid materials
+[Material] ID: c39e6fe3-f854-11f0-a198-00e04f12def1, Name: MODULES, Category: OffGrid-Panel
+[Material] ID: c3a93533-f854-11f0-a198-00e04f12def1, Name: INVERTERS, Category: OffGrid-Inverter
+[Material] ID: c3b6d7f6-f854-11f0-a198-00e04f12def1, Name: SOLAR STRUCTURE IN (KW), Category: OffGrid-Structure
+[Material] ID: c3bf5236-f854-11f0-a198-00e04f12def1, Name: DC CABLE, Category: OffGrid-BOS
+[Material] ID: c3c30b83-f854-11f0-a198-00e04f12def1, Name: EARTHING CABLE, Category: OffGrid-BOS
+[Material] ID: c3c644bc-f854-11f0-a198-00e04f12def1, Name: DCDB BOX, Category: OffGrid-Protection
+[Material] ID: c3c94312-f854-11f0-a198-00e04f12def1, Name: BATTERY, Category: OffGrid-Battery
+[Material] ID: c3cda5c2-f854-11f0-a198-00e04f12def1, Name: CONDUTE, Category: OffGrid-BOS
+[Material] ID: c3d0441c-f854-11f0-a198-00e04f12def1, Name: EARTHING ROD + CHEMICAL, Category: OffGrid-BOS
+[Material] ID: c3d276e5-f854-11f0-a198-00e04f12def1, Name: LA, Category: OffGrid-Protection
+[Material] ID: c3d45973-f854-11f0-a198-00e04f12def1, Name: MISCELLINIOUS ITEMS (CABLE TIE,GLAND,CABLE,TAG,LUGS), Category: OffGrid-BOS
+   -> Options for MISCELLINIOUS ITEMS (CABLE TIE,GLAND,CABLE,TAG,LUGS):
+      - [Option] ID: c3d50a44-f854-11f0-a198-00e04f12def1, Name: 1 SET
+[Material] ID: c3d630dc-f854-11f0-a198-00e04f12def1, Name: PIT COVER, Category: OffGrid-Civil
+[Material] ID: c3d82d1d-f854-11f0-a198-00e04f12def1, Name: INC, Category: OffGrid-Documentation
+[Material] ID: c3def504-f854-11f0-a198-00e04f12def1, Name: CIVIL MATERIAL, Category: OffGrid-Civil
+[Material] ID: c3e6d575-f854-11f0-a198-00e04f12def1, Name: TRANSPORT, Category: OffGrid-Logistics
